@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FNAF Lore Explained (Pre-UCN)</title>
+    <!-- Importing Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Setting up the Inter and Chakra Petch fonts -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            /* A subtle static/vignette effect */
+            background-color: #0a0a0a;
+            background-image: radial-gradient(ellipse at center, rgba(50,50,50,0.1) 0%, rgba(10,10,10,0.5) 70%, #000000 100%);
+            min-height: 100vh;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Chakra Petch', sans-serif;
+        }
+
+        /* Glitch/Flicker animation for main title */
+        @keyframes flicker {
+          0%, 18%, 22%, 25%, 53%, 57%, 100% {
+            opacity: 1;
+            text-shadow: 0 0 5px #f87171, 0 0 10px #f87171, 0 0 15px #ef4444, 0 0 20px #ef4444;
+          }
+          20%, 24%, 55% { 
+            opacity: 0.7; 
+            text-shadow: none;
+          }
+        }
+        .flicker-title {
+            animation: flicker 3s infinite linear;
+        }
+        
+        /* Section headers glow */
+        .section-title {
+            text-shadow: 0 0 6px #facc15, 0 0 10px #facc15;
+        }
+        
+        /* Flowchart box styling */
+        .flow-box {
+            background-color: #262626; /* bg-neutral-800 */
+            border: 2px solid #b91c1c; /* border-2 border-red-700 */
+            border-radius: 0.5rem; /* rounded-lg */
+            padding: 1rem; /* p-4 */
+            text-align: center; /* text-center */
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); /* transition-all duration-300 */
+            background-image: linear-gradient(to bottom right, #333, #1a1a1a);
+            box-shadow: 0 0 15px rgba(239, 68, 68, 0.3), 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .flow-box:hover {
+            transform: scale(1.03); /* hover:scale-[1.03] */
+            border-color: #ef4444; /* hover:border-red-500 */
+            box-shadow: 0 0 25px rgba(239, 68, 68, 0.6), 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        
+        /* Flowchart arrow styling */
+        @keyframes pulse-arrow {
+          0%, 100% { 
+            transform: scale(1); 
+            opacity: 0.7; 
+            text-shadow: 0 0 5px #ef4444;
+          }
+          50% { 
+            transform: scale(1.15); 
+            opacity: 1; 
+            text-shadow: 0 0 10px #f87171;
+          }
+        }
+        .flow-arrow {
+            display: flex; /* flex */
+            justify-content: center; /* justify-center */
+            align-items: center; /* items-center */
+            color: #ef4444; /* text-red-500 */
+            font-size: 2.25rem; /* text-4xl */
+            line-height: 2.5rem;
+            font-weight: 300; /* font-light */
+            margin-top: 0.5rem; /* my-2 */
+            margin-bottom: 0.5rem; /* my-2 */
+            animation: pulse-arrow 2s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="text-gray-100">
+
+    <div class="container mx-auto max-w-5xl p-4 sm:p-6 lg:p-8 my-8 sm:my-12 bg-neutral-900/80 backdrop-blur-sm rounded-xl border border-neutral-700 shadow-2xl shadow-black">
+
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <h1 class="flicker-title text-4xl sm:text-5xl font-extrabold text-red-500 mb-4 tracking-tighter">
+                The Lore of Five Nights at Freddy's
+            </h1>
+            <p class="text-xl text-gray-300">A Simplified Guide (Up to UCN)</p>
+            <p class="text-sm text-gray-500 mt-4 max-w-2xl mx-auto">
+                <strong>Disclaimer:</strong> The FNAF lore is incredibly dense and often intentionally vague. This website explains the most commonly accepted theories as of *Ultimate Custom Night*.
+            </p>
+        </header>
+
+        <main>
+
+            <!-- Section 1: The Founders & The First Tragedy -->
+            <section class="mb-16">
+                <h2 class="section-title text-3xl font-bold text-yellow-400 mb-6 border-b-2 border-gray-700 pb-2">1. The Founders & The First Tragedy</h2>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    Our story begins with two business partners: <strong class="text-blue-400">Henry Emily</strong>, the creative inventor who designed the animatronics, and <strong class="text-purple-400">William Afton</strong>, the charismatic and ruthless businessman. They co-founded Fazbear Entertainment, starting with "Fredbear's Family Diner." This diner featured their two original, special-purpose animatronics: Fredbear and Spring Bonnie. These "spring-lock" suits were a dual-design marvel: they could function as autonomous robots or be worn as costumes by employees.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    William Afton, however, was a sociopath and serial killer. His first known victim was Henry's own daughter, <strong class="text-green-400">Charlie Emily</strong>. As shown in the FNAF 6 "Security Puppet" minigame, other children locked Charlie out of the pizzeria in the rain. The Puppet, an animatronic Henry designed specifically to protect Charlie, was blocked from reaching her. William Afton drove up, murdered Charlie in the back alley, and drove off. The Puppet finally broke free, crawled out into the rain, and collapsed over Charlie's body. As its systems failed, Charlie's soul "possessed" the animatronic, merging with it. This single, vengeful act of Afton's sets the entire 30-year tragedy in motion.
+                </p>
+
+                <!-- Flowchart: The First Soul -->
+                <div class="flex flex-col items-center">
+                    <div class="flow-box w-full max-w-md">
+                        <h3 class="text-xl font-semibold">William Afton</h3>
+                        <p class="text-gray-400">Commits his first murder</p>
+                    </div>
+                    <div class="flow-arrow">&darr;</div>
+                    <div class="flow-box w-full max-w-md">
+                        <h3 class="text-xl font-semibold text-green-400">Charlie Emily (Henry's Daughter)</h3>
+                        <p class="text-gray-400">Is murdered by William outside the diner</p>
+                    </div>
+                    <div class="flow-arrow">&darr;</div>
+                    <div class="flow-box w-full max-w-md bg-green-900 border-green-500">
+                        <h3 class="text-2xl font-bold text-green-300">Charlie's soul possesses...</h3>
+                        <p class="text-4xl font-black">THE PUPPET</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: The Afton Family Falls Apart -->
+            <section class="mb-16">
+                <h2 class="section-title text-3xl font-bold text-yellow-400 mb-6 border-b-2 border-gray-700 pb-2">2. The Afton Family Falls Apart (FNAF 4 & Sister Location)</h2>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    William Afton had three children: an older son (<strong class="text-red-400">Michael</strong>), a younger son (<strong class="text-yellow-500">The Crying Child</strong>, or "C.C."), and a daughter (<strong class="text-pink-400">Elizabeth</strong>). William's obsession with his work and "Remnant" (soul-energy) led to the complete destruction of his own family. He opened "Circus Baby's Pizza World," featuring advanced "Funtime" animatronics. He specifically forbade Elizabeth from going near the main animatronic, Circus Baby. When Elizabeth ignored him, Baby—who was designed by William to capture and kill children with an ice-cream lure and internal claw—did exactly that. Elizabeth was pulled inside and killed, and her soul possessed Circus Baby.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    Meanwhile, the Crying Child was deeply terrified of the animatronics, possibly from witnessing Elizabeth's death. This fear was relentlessly exploited by his older brother, Michael, who would jump-scare him wearing a Foxy mask. The events of FNAF 4's main gameplay are theorized to be either nightmares C.C. had, or experiments William conducted on him. This torment culminated in 1983 at Fredbear's Family Diner. As a "prank" for his birthday, Michael and his friends shoved the Crying Child into the mouth of the Fredbear animatronic. The suit's spring-lock mechanism, sensitive to moisture, failed due to the child's tears. Its jaws snapped shut, crushing C.C.'s skull. This was the <strong class="text-red-600">"Bite of '83."</strong> The Crying Child's spirit is widely believed to have co-possessed <strong class="text-yellow-400">Golden Freddy</strong>, alongside another, more vengeful soul named Cassidy.
+                </p>
+
+                <!-- Flowchart: The Afton Children -->
+                <div class="flex flex-col lg:flex-row justify-around space-y-8 lg:space-y-0 lg:space-x-4">
+                    <!-- Path 1: Elizabeth -->
+                    <div class="flex flex-col items-center flex-1">
+                        <div class="flow-box w-full">
+                            <h3 class="text-xl font-semibold text-yellow-500">Crying Child (C.C.)</h3>
+                        </div>
+                        <div class="flow-arrow">&darr;</div>
+                        <div class="flow-box w-full">
+                            <p>Killed by <strong class="text-pink-400">Circus Baby</strong></p>
+                        </div>
+                        <div class="flow-arrow">&darr;</div>
+                        <div class="flow-box w-full bg-pink-900 border-pink-500">
+                            <p>Possesses <strong class="text-pink-300">Circus Baby</strong></p>
+                        </div>
+                    </div>
+                    <!-- Path 2: Crying Child -->
+                    <div class="flex flex-col items-center flex-1">
+                        <div class="flow-box w-full">
+                            <h3 class="text-xl font-semibold text-yellow-500">Crying Child</h3>
+                        </div>
+                        <div class="flow-arrow">&darr;</div>
+                        <div class="flow-box w-full">
+                            <p>Killed by <strong class="text-yellow-600">Fredbear</strong> (Bite of '83) due to Michael's prank</p>
+                        </div>
+                        <div class="flow-arrow">&darr;</div>
+                        <div class="flow-box w-full bg-yellow-900 border-yellow-500">
+                            <p>Possesses <strong class="text-yellow-300">Golden Freddy</strong> (with Cassidy)</p>
+                        </div>
+                    </div>
+                    <!-- Path 3: Michael -->
+                    <div class="flex flex-col items-center flex-1">
+                        <div class="flow-box w-full">
+                            <h3 class="text-xl font-semibold text-red-400">Michael Afton</h3>
+                        </div>
+                        <div class="flow-arrow">&darr;</div>
+                        <div class="flow-box w-full">
+                            <p>Causes the Bite of '83</p>
+                        </div>
+                        <div class="flow-arrow">&darr;</div>
+                        <div class="flow-box w-full bg-gray-700">
+                            <p>Begins a quest for redemption... (see section 4)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: The Missing Children Incident -->
+            <section class="mb-16">
+                <h2 class="section-title text-3xl font-bold text-yellow-400 mb-6 border-b-2 border-gray-700 pb-2">3. The Missing Children Incident (FNAF 1 & 2)</h2>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    In 1985, at the new Freddy Fazbear's Pizza (the location from FNAF 1), William Afton committed his most infamous crime. Driven by a twisted desire to experiment with "Remnant" and achieve immortality, he used the <strong class="text-yellow-600">Spring Bonnie</strong> suit to lure five children—Susie, Jeremy, Fritz, Gabriel, and Cassidy—to a back "safe room." He murdered all five and hid their bodies.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    <strong class="text-green-400">The Puppet</strong>, possessed by Charlie's protective soul, found the bodies. In the "Give Gifts, Give Life" minigame, we see the Puppet tragically "helping" them. It places their bodies inside the four main animatronics: Freddy (Gabriel), Bonnie (Jeremy), Chica (Susie), and Foxy (Fritz). The fifth child, <strong class="text-yellow-400">Cassidy</strong>, became the second soul to possess Golden Freddy, joining the Crying Child. These possessed animatronics, now haunted by the confused and vengeful spirits of children, became the deadly threat in FNAF 1.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    <strong class="text-blue-300">FNAF 2</strong> is a prequel set in 1987 at an even larger pizzeria. This location featured the new "Toy" animatronics (Toy Freddy, Toy Bonnie, etc.). William Afton struck *again* here, murdering *another* set of children (seen in the "Save Them" minigame), which is why the Toy animatronics are *also* aggressive and haunted. FNAF 2 ends with the infamous <strong class="text-red-600">"Bite of '87,"</strong> where an animatronic (likely Mangle) bit a security guard, causing the location to be shut down and the "Toy" line to be scrapped.
+                </p>
+
+                <!-- Flowchart: The Gift of Life -->
+                <div class="flex flex-col items-center">
+                    <div class="flow-box w-full max-w-lg">
+                        <h3 class="text-xl font-semibold text-purple-400">William Afton</h3>
+                        <p>Murders 5 children (The Missing Children Incident)</p>
+                    </div>
+                    <div class="flow-arrow">&darr;</div>
+                    <div class="flow-box w-full max-w-lg">
+                        <h3 class="text-xl font-semibold text-green-400">The Puppet (Charlie)</h3>
+                        <p>"Gives Life" to the 5 children</p>
+                    </div>
+                    <div class="flow-arrow">&darr;</div>
+                    <div class="flow-box w-full max-w-lg bg-blue-900 border-blue-500">
+                        <h3 class="text-xl font-semibold">The children's souls possess...</h3>
+                        <p class="text-lg font-medium">Freddy, Bonnie, Chica, Foxy, & Golden Freddy</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: The Birth of Springtrap & The "Undead" Son -->
+            <section class="mb-16">
+                <h2 class="section-title text-3xl font-bold text-yellow-400 mb-6 border-b-2 border-gray-700 pb-2">4. The Birth of Springtrap & The "Undead" Son</h2>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    This section combines two crucial events that define our main hero and villain.
+                    <br><br>
+                    <strong>The Scooping Room (Sister Location):</strong> Years after the Bite of '83, <strong class="text-red-400">Michael Afton</strong>, now an adult, embarks on a quest for redemption. His father, William, sends him to the underground "Circus Baby's Entertainment and Rental" facility with a simple instruction: "put his sister back together." Michael, seeking to atone for killing his brother, obeys. However, he is tricked by Circus Baby (Elizabeth). The Funtime animatronics merge into a single, horrifying entity called <strong class="text-gray-400">Ennard</strong>. Ennard lures Michael to the "Scooping Room," where a massive machine disembowels him and ejects his organs. Ennard then wears Michael's hollowed-out skin as a disguise to escape the facility. Michael's body rots (turning him purple), but he miraculously "survives" when Ennard ejects itself from his body. He is held together by the "Remnant" he was injected with, becoming an undead, walking corpse determined to find his father.
+                    <br><br>
+                    <strong>The Spring-Lock Failure (Post-FNAF 1):</strong> Sometime after 1993, after the FNAF 1 pizzeria is shut down and abandoned, William Afton returns. His goal is to dismantle the original four animatronics to harvest their "Remnant" (the metal containing the children's souls) for his experiments. He succeeds, but in doing so, he frees the ghosts of the 5 children. The ghosts corner the terrified William in the old, leaking safe room. He tries to hide inside the one thing he thinks will protect him: the rotting <strong class="text-yellow-600">Spring Bonnie</strong> suit. As he laughs at the ghosts, the moisture from the leaky roof causes the suit's spring-lock mechanisms to fail catastrophically. The locks snap shut, crushing and mutilating William's body. He bleeds out, and his soul becomes trapped inside the animatronic, merging with the machinery. He is sealed in the room and forgotten for 30 years, eventually becoming... <strong class="text-lime-500">SPRINGTRAP</strong>.
+                </p>
+
+                <!-- Flowchart: Two Fates -->
+                <div class="flex flex-col lg:flex-row justify-around space-y-8 lg:space-y-0 lg:space-x-4">
+                    <!-- Path 1: Michael -->
+                    <div class="flex flex-col items-center flex-1">
+                        <div class="flow-box w-full">
+                            <h3 class="text-xl font-semibold text-red-400">Michael Afton</h3>
+                            <p>Goes to Circus Baby's (Sister Location)</p>
+                        </div>
+                        <div class="flow-arrow">&darr;</div>
+                        <div class="flow-box w-full">
+                            <p>Tricked by Ennard (Baby + Funtimes)</p>
+                        </div>
+                        <div class="flow-arrow">&darr;</div>
+                        <div class="flow-box w-full bg-purple-900 border-purple-500">
+                            <p>Gets "Scooped," body is worn by Ennard. Is injected with Remnant and becomes an undead, purple corpse.</p>
+                        </div>
+                    </div>
+                    <!-- Path 2: William -->
+                    <div class="flex flex-col items-center flex-1">
+                        <div class="flow-box w-full">
+                            <h3 class="text-xl font-semibold text-purple-400">William Afton</h3>
+                            <p>Dismantles original animatronics</p>
+                        </div>
+                        <div class="flow-arrow">&darr;</div>
+                        <div class="flow-box w-full">
+                            <p>Cornered by ghosts, hides in Spring Bonnie suit</p>
+                        </div>
+                        <div class="flow-arrow">&darr;</div>
+                        <div class="flow-box w-full bg-lime-900 border-lime-500">
+                            <p>Spring-lock failure kills him. Becomes <strong class="text-lime-300">SPRINGTRAP</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 5: The Final Labyrinth (FNAF 3 & 6) -->
+            <section class="mb-16">
+                <h2 class="section-title text-3xl font-bold text-yellow-400 mb-6 border-b-2 border-gray-700 pb-2">5. The Final Labyrinth (FNAF 3 & FNAF 6)</h2>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    <strong class="text-gray-400">FNAF 3:</strong> 30 years later (around 2023), a horror attraction called "Fazbear's Fright" is built. They salvage old relics, including the newly discovered Springtrap. The night guard they hire is heavily implied to be <strong class="text-red-400">Michael Afton</strong>, still trying to find and stop his father. Michael is tormented by "Phantom" animatronics (hallucinations of the original victims), all while surviving the very real threat of Springtrap. At the end of the week, Michael is believed to have set the building on fire in an attempt to destroy his father and free the souls. While this releases the "Phantom" spirits, Springtrap (William) survives the fire.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    <strong class="text-orange-500">FNAF 6 (Pizzeria Simulator):</strong> This is the grand finale, orchestrated by <strong class="text-blue-400">Henry Emily</strong>. He creates one final, elaborate trap disguised as a new pizzeria. He hires a franchisee to run it, <strong class="text-red-400">Michael Afton</strong>, who knows this is a suicide mission. Their goal is to lure the last four remaining haunted entities to one place. Henry uses audio lures to draw them into a "labyrinth with no exit." The four targets are:
+                    <br> &bull; <strong class="text-lime-400">Scraptrap:</strong> William Afton, who rebuilt himself after the FNAF 3 fire.
+                    <br> &bull; <strong class="text-pink-400">Scrap Baby:</strong> Elizabeth Afton, who was ejected from Ennard and rebuilt her own body.
+                    <br> &bull; <strong class="text-gray-400">Molten Freddy:</strong> The rest of Ennard (the Funtimes and other MCI souls), now controlled by Funtime Freddy.
+                    <br> &bull; <strong class="text-green-400">Lefty:</strong> A suit Henry built to "Lure, Encapsulate, Fuse, Transport, and Extract" one specific soul: <strong class="text-green-400">The Puppet</strong>, his daughter Charlie.
+                    <br>Once all are inside, Henry cuts the connection. He delivers a final speech, condemning his old partner William ("Although, for one of you, the darkest pit of Hell has opened to swallow you whole") and freeing the others, including his daughter, Michael, and the MCI souls. He burns the building to the ground, staying inside to die with them.
+                </p>
+
+                <!-- Flowchart: Henry's Trap -->
+                <div class="flex flex-col items-center">
+                    <div class="flow-box w-full max-w-lg">
+                        <h3 class="text-xl font-semibold text-blue-400">Henry Emily's Plan</h3>
+                        <p>A new pizzeria is built as a labyrinth</p>
+                    </div>
+                    <div class="flow-arrow">&darr;</div>
+                    <div class="flow-box w-full max-w-lg">
+                        <h3 class="text-xl font-semibold">The remaining souls are lured in:</h3>
+                        <ul class="list-disc list-inside text-left p-2">
+                            <li><strong class="text-lime-400">Scraptrap</strong> (William Afton, survived the fire)</li>
+                            <li><strong class="text-pink-400">Scrap Baby</strong> (Elizabeth, ejected from Ennard)</li>
+                            <li><strong class="text-gray-400">Molten Freddy</strong> (The rest of Ennard/MCI/Funtime souls)</li>
+                            <li><strong class="text-green-400">Lefty</strong> (A suit Henry built to capture The Puppet/Charlie)</li>
+                        </ul>
+                    </div>
+                    <div class="flow-arrow">&darr;</div>
+                    <div class="flow-box w-full max-w-lg">
+                        <h3 class="text-xl font-semibold text-red-400">Michael Afton (The Manager)</h3>
+                        <p>He stays, ready to die with them.</p>
+                    </div>
+                    <div class="flow-arrow">&darr;</div>
+                    <div class="flow-box w-full max-w-lg bg-orange-900 border-orange-500">
+                        <h3 class="text-xl font-semibold">"Connection Terminated"</h3>
+                        <p>Henry burns the building, freeing the souls (Charlie, Elizabeth, Michael, the MCI) and sending William to "hell."</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 6: The Eternal Torment (UCN) -->
+            <section class="mb-16">
+                <h2 class="section-title text-3xl font-bold text-yellow-400 mb-6 border-b-2 border-gray-700 pb-2">6. The Eternal Torment (Ultimate Custom Night)</h2>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    <strong class="text-red-600">Ultimate Custom Night (UCN)</strong> is not a standard game; it is William Afton's personal hell. After the fire in FNAF 6, all the other souls (Charlie, Elizabeth, Michael, the MCI) passed on, finding peace. However, one soul was too vengeful to let go. This spirit, referred to as <strong class="text-yellow-400">"The One You Should Not Have Killed"</strong> (believed to be Cassidy, the 5th MCI victim in Golden Freddy), traps William's soul in a state of eternal torment.
+                </p>
+                <p class="text-lg leading-relaxed text-gray-300 mb-8">
+                    This spirit forces William to be endlessly attacked by every animatronic he created or caused to be haunted, all of them manifestations of his evil. The "Old Man Consequences" minigame suggests that another spirit (perhaps C.C.?) is telling Cassidy to "Rest your own soul. Leave the demon to his demons," urging her to move on. Cassidy refuses, choosing instead to continue torturing her killer forever. This is William's final, inescapable punishment, bringing the original saga to a definitive, and terrifying, close.
+                </p>
+
+                <!-- Flowchart: UCN -->
+                <div class="flex flex-col items-center">
+                    <div class="flow-box w-full max-w-md">
+                        <h3 class="text-xl font-semibold text-purple-400">William Afton's Soul</h3>
+                        <p>After the FNAF 6 fire</p>
+                    </div>
+                    <div class="flow-arrow">&darr;</div>
+                    <div class="flow-box w-full max-w-md">
+                        <h3 class="text-xl font-semibold text-yellow-400">"The One You Should Not Have Killed" (Cassidy/Golden Freddy)</h3>
+                        <p>Traps his soul, refusing to let him die</p>
+                    </div>
+                    <div class="flow-arrow">&darr;</div>
+                    <div class="flow-box w-full max-w-md bg-red-900 border-red-500">
+                        <h3 class="text-xl font-semibold">William's Personal Hell (UCN)</h3>
+                        <p class="text-lg font-medium">Forced to face his creations for eternity.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-16 pt-8 border-t border-gray-700">
+            <p class="text-gray-500">Website and lore summary created based on community theories.</p>
+            <p class="text-gray-600 text-sm">FNAF and all related characters are property of Scott Cawthon.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
